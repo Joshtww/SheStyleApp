@@ -1,0 +1,20 @@
+{
+  "short_name": "SheStyle",
+  "name": "SheStyle Management",
+  "icons": [
+    {
+      "src": "/appstore.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    },
+    {
+      "src": "/playstore.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#000000",
+  "background_color": "#000000"
+}
